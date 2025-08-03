@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# Diretórios de build (se houver)
+dist/
+build/
+
+# Editor e sistema operacional
+.vscode/
+.DS_Store
+.idea/
+*.swp
